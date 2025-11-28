@@ -1,0 +1,3 @@
+--- Final Evaluation of Best Model ---
+Train: Dog=0.5232, Cat=0.7495
+Test:  Dog=0.6056, Cat=0.7106
